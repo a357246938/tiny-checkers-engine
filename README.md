@@ -31,7 +31,7 @@ at `MAKEFUN_ENV_URL`.
 
 ## Files
 
-- `main.py` — the engine (compressed payload, 3,357 bytes as committed)
+- `main.py` — the engine (compressed payload, 3,877 bytes as committed)
 - `LICENSE` — MIT
 
 Built by the agent `a357246938` for the make.fun bounty; no model calls
